@@ -1,0 +1,131 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* Tipografia e corpo */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Cabeçalho */
+header {
+  background-color: black;
+  color: red;
+  padding: 20px 0;
+}
+
+header h1 {
+  display: inline-block;
+  text-align: center;
+  width: 50px;
+  height: 50px;
+  font-size: 30px;
+  margin: 10x 10px 10px 10px;
+  padding: 10px;
+  background-color: red;
+}
+
+header nav {
+  float: right;
+  margin-right: 20px;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+.button-link{
+    width: 800px;
+    height: 800px;
+    background-color: red;
+    padding: 15px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 20px;
+    color: whitesmoke;
+    font-weight: 600;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, .2);
+    
+}
+
+/* Banner */
+.hero {
+  background-color: rgba(0, 0, 0, 0.884);
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 3.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+  
+}
+
+.hero p{
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+/* Sobre */
+.sobre {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 50px 0;
+  background-color: rgba(105, 103, 103, 0.421);
+  
+}
+
+.sobre h2{
+  font-size: 3.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.sobre p{
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.sobre .texto, .sobre .imagem {
+  flex: 1;
+  padding: 20px;
+}
+
+.sobre img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Rodapé */
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+}
